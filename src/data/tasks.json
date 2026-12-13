@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Veritabanı modelini tasarla",
+    "description": "Görev veri yapısını belirle",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "musa",
+    "project": "TaskFlow",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  }
+]
